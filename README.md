@@ -28,18 +28,6 @@ I look for problems existing AI tools leave unsolved, try new models and tools a
 
 ---
 
-## 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="assets/ai-tool-logos.svg" width="428" alt="OpenAI, Claude, Gemini, DeepSeek, Groq, Hugging Face, LangChain, MCP, Codex, Cursor, GitHub Copilot" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,flask,js,ts,react,nextjs,nodejs,tailwind,pnpm,postgres,supabase,prisma,redis,mysql,sqlite,docker,vercel,githubactions,linux,git,github,gitlab,vscode,figma&amp;perline=9" alt="Python, PyTorch, TensorFlow, FastAPI, Flask, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, pnpm, PostgreSQL, Supabase, Prisma, Redis, MySQL, SQLite, Docker, Vercel, GitHub Actions, Linux, Git, GitHub, GitLab, VS Code, Figma" />
-</p>
-
----
-
 ## 🔮 `about.yaml`
 
 ```yaml
