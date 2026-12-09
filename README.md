@@ -48,14 +48,14 @@ experience:
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Stats
 
 <div align="center">
   <table>
     <tr>
-      <td width="50%">
+      <!-- <td width="50%">
         <img src="assets/stats/stats.svg" alt="Public GitHub stats, including commits in the last year" />
-      </td>
+      </td> -->
       <td width="50%">
         <img src="assets/stats/streak.svg" alt="GitHub contribution totals and streaks" />
       </td>
@@ -63,9 +63,9 @@ experience:
   </table>
 </div>
 
-<p align="center">
+<!-- <p align="center">
 <img src="assets/stats/langs.svg" alt="Most used languages in public GitHub repositories" style="max-width: 100%; height: auto;"/>
-</p>
+</p> -->
 
 ---
 
