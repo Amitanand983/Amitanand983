@@ -8,9 +8,9 @@ I’m an AI engineer and researcher building [WhiteHuts](https://whitehuts.com/)
 
 ## What I’m building
 
-At WhiteHuts, I’m building [NewsAI](https://newsai.whitehuts.com/), which turns AI news into short, source-linked briefings, alongside other AI products.
+I built [stillfree.dev](https://stillfree.dev/), a directory of free tiers for developer tools. Every limit is quoted from the provider's own page, and a daily check flags when that line changes or disappears.
 
-I also built [stillfree.dev](https://stillfree.dev/), a directory of free tiers for developer tools. Every limit is quoted from the provider's own page, and a daily check flags when that line changes or disappears.
+At WhiteHuts, I’m building [NewsAI](https://newsai.whitehuts.com/), which turns AI news into short, source-linked briefings, alongside other AI products.
 
 I look for problems existing AI tools leave unsolved, try new models and tools as they’re released, and build experiments to see what works.
 
